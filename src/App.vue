@@ -102,14 +102,21 @@ function Print() {
     </section>
     <section id="projects">
       <h4 class="title">Projects</h4>
+      <Project name="Home Lab"
+        description="Low-power TrueNAS home server on a ZimaBoard 2 with ZFS pools, self-hosted apps and automated snapshot and replication backups."
+        :stack="['TrueNAS', 'ZFS', 'Immich', 'Syncthing', 'SMB', 'Linux']"
+        :screens="['homeLab1.jpg', 'homeLab2.jpg', 'homeLab3.png']"
+        source="https://github.com/totdy/HomeLab" />
       <Project name="Greenhouse CMS"
         description="User-friendly dashboard I built for my mom to track greenhouse harvests, sales, and revenue."
-        :stack="['Docker', 'FastAPI', 'Pydantic', 'Alembic', 'SQLite', 'Vue', 'TypeScript', 'CSS', 'Chart.js', 'i18n']"
+        :stack="['Docker', 'FastAPI', 'Pydantic', 'Alembic', 'SQLite', 'Vue', 'TypeScript', 'Chart.js', 'i18n']"
         :screens="['greenhouseCMS1.png', 'greenhouseCMS2.png', 'greenhouseCMS3.png']"
         source="https://github.com/totdy/GreenhouseCMS" />
-      <Project name="Home Away" description="Developed a simple Airbnb clone as my final project."
+      <Project name="Home Away" 
+        description="Developed a simple Airbnb clone as my final project."
         :stack="['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript']"
-        :screens="['homeAway1.png', 'homeAway2.png', 'homeAway3.png']" source="https://github.com/totdy/HomeAway" />
+        :screens="['homeAway1.png', 'homeAway2.png', 'homeAway3.png']" 
+        source="https://github.com/totdy/HomeAway" />
     </section>
   </main>
 </template>

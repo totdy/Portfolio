@@ -2,7 +2,7 @@
     <div class="details">
         <div class="title">
             <h2>{{ title }}</h2>
-            <p :title="experienceTime">{{ when[0] }} - {{ when[1] }}</p>
+            <p :title="experienceTime">{{ when[0] }} - {{ when[1] || 'Present' }}</p>
         </div>
         <ul>
             <li v-for="what in whats" :key="what">{{ what }}</li>
@@ -33,8 +33,8 @@ const props = defineProps(
         }
     });
 
-const start = new Date(props.when[0]!);
-const end = new Date(props.when[1]!);
+const start = new Date("01 " + props.when[0]!);
+const end = new Date((props.when[1] ? "01 " + props.when[1] : new Date()));
 let years = end.getFullYear() - start.getFullYear();
 let months = end.getMonth() - start.getMonth();
 

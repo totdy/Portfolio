@@ -79,6 +79,16 @@ function Print() {
     </section>
     <section id="work">
       <h4 class="title">Work Experience</h4>
+      <Experience at="Lufthansa LSP" atLink="https://www.lufthansa-lgsp.com" logo="lsp.png">
+        <ExperienceDetails title="IT and Process Agent" :when="['Oct 2026']" :whats="[
+          'Provide daily technical support to staff, handling help desk tickets, diagnosing software and hardware issues and guiding users through step-by-step solutions',
+          'Manage access rights to applications, systems and office spaces, including account setup and onboarding for new users',
+          'Administer the Genesys Cloud contact center platform, including implementation, management and user training',
+          'Design and document internal processes and workflows, review them regularly and make sure they are followed',
+          'Built automation scripts to collect and transform data from the Genesys Cloud REST API into report files, improving data integration and reducing manual processing'
+        ]"
+          :skills="['IT Support', 'Troubleshooting', 'Access Management', 'IT Asset Management', 'Genesys Cloud', 'Process Management', 'User Onboarding & Training', 'Hardware & Cabling', 'REST API', 'Automations']" />
+      </Experience>
       <Experience at="iS Intelligent Solutions" atLink="https://is-intelligentsolutions.com" logo="is.png">
         <ExperienceDetails title="Full Stack Developer" :when="['May 2021', 'Sep 2023']" :whats="[
           'Improved system security by implementing two-factor authentication (2FA)',
